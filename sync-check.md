@@ -1,3 +1,3 @@
 # AutumnMark sync check
 
-Test revision 3.
+Test revision 4.
